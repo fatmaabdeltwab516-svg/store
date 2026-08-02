@@ -1,0 +1,667 @@
+@import url('https://fonts.googleapis.com/css2?family=Chau+Philomene+One:ital@0;1&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+     border:1px solid #343A401F;
+     @media screen and (max-width:767px){
+            width: 100%;
+            
+        }
+    .container{
+        max-width: 1040px;
+        @media screen and (max-width:767px){
+            width: 100%;
+
+        }
+        .box{
+            background-color: #7749F826;
+            border-radius: 4px;
+               @media screen and (max-width:767px){
+                display: none;
+                background-image: url(./hamburger-menu.svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                max-width: 40px;
+                padding-right: 16px;
+            
+                }
+            img{
+            width: 21px;
+            height: 20px;
+              @media screen and (max-width:767px){
+                display: none;
+            }
+            }
+            p{
+                 font-family: "Chau Philomene One", sans-serif;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                line-height: 28px;
+                letter-spacing: 0%;
+                color: #343A4080;
+                margin-left: 12px;
+                   @media screen and (max-width:767px){
+                display: none;
+                }
+            }
+        }
+        .img-nav{
+             @media screen and (max-width:767px){
+                display: none;
+                }
+            }
+    }
+        
+   
+}
+#section1{
+    width: 100%;
+    height: auto;
+    @media screen and (max-width:767px){
+            width: 100%;
+        } 
+    .container{
+        max-width: 1040px;
+        @media screen and (max-width:767px){
+            width: 100%;
+          
+        }   
+        .box{
+            @media screen and (max-width:767px){
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            margin-left: 12px;
+            .col-3{
+                @media screen and (max-width:767px){
+                 width: 100%;
+                 display: flex;
+                justify-content: center;
+                align-items: center;
+                }   
+            }
+            }   
+            .img-1{
+                  max-width: 100%;
+                min-width: 242px;
+                min-height: 190px;
+                background-image: url(./Rectangle\ 37.svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                 @media screen and (max-width:767px){
+                    width: 100%;
+                }  
+            }
+            .img-2{
+                max-width: 100%;
+                width: 251px;
+                height: 190px;
+                background-image: url(./card-img.svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                  @media screen and (max-width:767px){
+                    width: 100%;
+                }  
+            }
+             .img-3{
+                max-width: 100%;
+                width: 251px;
+                height: 190px;
+                background-image: url(./Rectangle\ 37\ \(1\).svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                  @media screen and (max-width:767px){
+                    width: 100%;
+                }  
+            }
+            .img-4{
+                max-width: 100%;
+                width: 251px;
+                height: 190px;
+                background-image: url(./card-img\ \(1\).svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                  @media screen and (max-width:767px){
+                    width: 100%;
+                }  
+            }
+            h1{
+                font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 26px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #343A40;
+                 @media screen and (max-width:767px){
+                    width: 100%;
+                } 
+            }
+            h2{
+              font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 22px;
+                line-height: 100%;
+                letter-spacing: 0%; 
+                color: #7749F8; 
+            }
+            p{
+             font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 28px;
+                letter-spacing: 0%;
+                color: #343A40CC;  
+            }
+            button{
+                width: 227px;
+                height: 50px;
+                background-color: #7749F8;
+                  font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 22px;
+                line-height: 100%;
+                letter-spacing: 0%; 
+                color: #FFFFFF;
+                border-radius: 4px;
+                border: 0;
+                margin-left: 6px;
+                 @media screen and (max-width:767px){
+                    width: 272px;
+                    margin-right: 12px;
+                    margin-left: 12px;
+                } 
+            }
+            .b-1{
+                background-color: #DC3545;
+                
+            }
+            .b-2{
+                 background-color: #DC3545;
+            }
+             .img-b-1{
+                max-width: 100%;
+                width: 251px;
+                height: 190px;
+                background-image: url(./Rectangle\ 37\ \(2\).svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                  @media screen and (max-width:767px){
+                    width: 100%;
+                }  
+            }
+            .img-b-2{
+                max-width: 100%;
+                width: 251px;
+                height: 190px;
+                background-image: url(./Rectangle\ 37\ \(3\).svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                  @media screen and (max-width:767px){
+                    width: 100%;
+                }  
+            }
+             .img-b-3{
+                max-width: 100%;
+                width: 251px;
+                height: 190px;
+                background-image: url(./card-img\ \(2\).svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                  @media screen and (max-width:767px){
+                    width: 100%;
+                }  
+            }
+            .img-b-4{
+                max-width: 100%;
+                width: 251px;
+                height: 190px;
+                background-image: url(./Rectangle\ 37\ \(4\).svg);
+                background-size: cover;
+                background-repeat: no-repeat;
+                  @media screen and (max-width:767px){
+                    width: 100%;
+                }  
+            }
+        } 
+    }
+   
+}
+#section2{
+    .container{
+        max-width: 1040px;
+        @media screen and (max-width:767px){
+            width: 100%;
+          
+        }  
+        img{
+            max-width: 536px;
+            padding-right: 24px;
+            @media screen and (max-width:767px){
+                width: 296px;
+            }
+        }
+        .box-1{
+            @media screen and (max-width:767px){
+            width: 100%;
+           margin-left: 12px;
+            }
+            .col-6{
+               @media screen and (max-width:767px){
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+     
+            } 
+            }
+            img{
+            max-width: 536px;
+            padding-right: 24px;
+            }  
+            .box{
+                max-width: 480px;
+              
+                 }
+               .col-4{
+                    @media screen and (max-width:767px){
+                    width: 100%;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: flex-start;
+                     
+                    }
+                    .img-t{
+                     
+                     @media screen and (max-width:767px){
+                       
+                        width: 296px;
+                        height: auto;
+                        margin-bottom: 24px;
+                        padding-right: 151px;
+                        }  
+                    }
+                    .img-c{
+                         @media screen and (max-width:767px){
+                             width: 296px;
+                            height: 56px;
+                             margin-bottom: 24px;
+                            padding-right: 177px;
+                        }   
+                    }
+                    .img-r{
+                         @media screen and (max-width:767px){
+                             width: 296px;
+                            height: 56px;
+                            padding-right: 161px;
+                         }
+                    }
+                
+            }
+        
+            h1{
+            font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 40px;
+                line-height: 40%;
+                letter-spacing: 0%;
+                color: #343A40;
+                @media screen and (max-width:767px){
+                    padding-top: 24px;
+                }
+            }
+            h2{
+            font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 32px;
+                line-height: 48%;
+                letter-spacing: 0%; 
+                color: #7749F8;
+                span{
+                    color: #A0A0A0;
+                    font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 24px;
+                line-height: 32%;
+                letter-spacing: 0%; 
+                }
+            }
+            p{
+                font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 24px;
+                letter-spacing: 0%;
+                color: #343A40CC;
+             }
+            .buttons{
+                  @media screen and (max-width:767px){
+                    width: 100%;
+                    max-width: 296px;
+                display: flex;
+                flex-direction: column;
+                   
+                }
+                button{
+                  width: 232px;
+                height: 56px;
+                background-color: #7749F8;
+                  font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 22px;
+                line-height: 100%;
+                letter-spacing: 0%; 
+                color: #FFFFFF;
+                border-radius: 6px;
+                border: 0;
+                @media screen and (max-width:767px){
+                    width: 100%;
+                    max-width: 296px;
+                    margin-right: 24px; 
+                }
+              
+            }
+             .b-1{
+                     background-color:#FFFFFF;
+                     color:  #7749F8;
+                     border:2px solid #7749F8;
+                      @media screen and (max-width:767px){
+                        margin-bottom: 16px;
+                 }
+            }
+        
+        }
+        }
+    }
+}
+#section3{
+    .container{
+        max-width: 1040px;
+           @media screen and (max-width:767px){
+            width: 100%;
+            padding: 0 16px;
+            display: flex;
+            flex-direction: column;
+        }
+        h1{
+             font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 32px;
+                line-height: 24%;
+                letter-spacing: 0%;
+                color: #343A40;  
+        }
+        .card-left{
+            max-width: 508px;
+            max-height: 364px;
+            padding-right: 24px;
+             @media screen and (max-width:767px){
+            width: 100%;
+            padding-bottom: 24px;
+            margin-left: 12px;
+           
+            }
+            .card1{
+                 img{
+                    width: 90px;
+                    height: 90px;
+                    @media screen and (max-width:767px){
+                        width: 80px;
+                    }
+                 }
+                h1{
+               font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 22px;
+                line-height: 24%;
+                letter-spacing: 0%;
+                color: #343A40;   
+               
+                 }
+                h2{
+                font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 32%;
+                letter-spacing: 0%;
+                color: #343A40;   
+                }
+                .text1{
+                width: 299px;
+                height: 80px;
+                padding-left: 15px;
+                padding-top: 12px;
+                @media screen and (max-width:767px){
+                 min-width: 106px;
+                  min-height: 80px;
+                  padding-left: 8px;
+                }
+                h1{
+               font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 22px;
+                line-height: 24%;
+                letter-spacing: 0%;
+                color: #343A40;   
+                padding-bottom: 24px;
+                @media screen and (max-width:767px){
+                    font-size: 16px;
+                    line-height: 22%;
+                }  
+                }
+                h2{
+                font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 32%;
+                letter-spacing: 0%;
+                color: #343A40;
+                 @media screen and (max-width:767px){
+                    font-size: 14px;
+                    line-height: 16%;
+                } 
+                }
+                
+                }
+                .img-text1{
+                    width: 104px;
+                    height: 80px;
+                    background-image: url(./Right\ Side.png);
+                    background-size: cover;
+                    background-repeat: no-repeat;
+                   @media screen and (max-width:767px){
+                    min-width: 102px;
+                    min-height: 80px;
+                    
+                   }
+                }
+            }
+            .card2{
+                 img{
+                    width: 90px;
+                    height: 90px;
+                    @media screen and (max-width:767px){
+                       width: 80px;
+                       height: 80px;
+                       margin-left: -12px;
+                    }
+                 }
+                .text2{
+                width: 299px;
+                height: 80px;
+                 padding-left: 15px;
+                padding-top: 12px;
+                 @media screen and (max-width:767px){
+                    min-width: 106px;
+                  min-height: 80px;
+                  padding-left: 0px;
+                }
+                h1{
+               font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 22px;
+                line-height: 24%;
+                letter-spacing: 0%;
+                color: #343A40;   
+                padding-bottom: 24px;
+                  @media screen and (max-width:767px){
+                    font-size: 16px;
+                    line-height: 22%;
+                } 
+                }
+                h2{
+                font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 32%;
+                letter-spacing: 0%;
+                color: #343A40;
+                 @media screen and (max-width:767px){
+                    font-size: 14px;
+                    line-height: 16%;
+                } 
+                }
+                } 
+                img{
+                    min-width: 102px;
+                    min-height: 80px;
+                }  
+            }
+        }
+        
+      .card-right{
+        @media screen and (max-width:767px){
+            width: 100%;
+           margin-left: 12px;
+           margin-right: 12px;
+        }
+         .card-r{
+        max-width: 508px;
+        height:424px ;
+         padding:0 34px 48px 34px;
+          
+            h1{
+                font-family: Chau Philomene One;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                line-height: 24px;
+                letter-spacing: 3%;
+                vertical-align: bottom;
+                color: #343A40;
+                padding-top: 16px;
+                  @media screen and (max-width:767px){
+                    font-size: 20px;
+                    line-height: 16px;
+                  }
+              
+            }
+            h2{
+                 
+                font-family: Chau Philomene One;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                line-height: 32px;
+                letter-spacing: 0.5%;
+                vertical-align: bottom;
+                color: #545454;
+                 padding-top: 8px;
+
+            }
+            }
+            span{
+             padding-top: 16px;
+            font-family: Chau Philomene One;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 16px;
+            line-height: 32px;
+            letter-spacing: 3%;
+            color: #343A40;
+           
+            .spical{
+                padding-top: 8px;
+            }
+           
+            }
+            button{
+                  width: 436px;
+                height: 56px;
+                background-color: #7749F8;
+                  font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 22px;
+                line-height: 100%;
+                letter-spacing: 0%; 
+                color: #FFFFFF;
+                border-radius: 6px;
+                border: 0;
+                margin-top: 48px;
+                @media screen and (max-width:767px){
+                    width: 100%;
+                    max-width: 248px;
+                    margin-top: 32px;
+                   
+                }
+            }
+       }
+    }
+}
+
+footer{
+     border:1px solid #343A401F;
+    .container{
+        max-width: 1040px;
+            padding-top: 48px;
+            @media screen and (max-width:767px){
+            width: 100%;
+         
+            } 
+        .box2{
+            @media screen and (max-width:767px){
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            
+            .col-4{
+                  @media screen and (max-width:767px){
+                padding-bottom: 48px;
+            } 
+            }
+            } 
+           .img{
+            width: 120px;
+           }
+            p{
+                font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 22px;
+                letter-spacing: 0%;
+                color: #343A40CC;
+                @media screen and (max-width:767px){
+                    width: 200px;
+                }
+            }
+            h1{
+               font-family: Chau Philomene One;
+                font-weight: 400;
+                font-size: 20px;
+                line-height: 32%;
+                letter-spacing: 0%;
+                color: #343A40; 
+                @media screen and (max-width:767px){
+                    width: 200px;
+                }
+            }
+            .col-4{
+                max-width: 200px;
+            }
+            
+        }
+    }
+        
+}
